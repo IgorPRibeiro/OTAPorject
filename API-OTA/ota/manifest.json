@@ -1,0 +1,7 @@
+{
+  "version": "1.0.2",
+  "minAppVersion": "1.0.0",
+  "bundleUrl": "http://192.168.0.26:3000/index.android.bundle",
+  "assetsUrl": "http://192.168.0.26:3000/assets/",
+  "releaseNotes": "Melhorias de performance e correção de bugs."
+}
